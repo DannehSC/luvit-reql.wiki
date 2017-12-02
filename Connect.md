@@ -15,4 +15,5 @@ You may ask yourself, "what is options". Then I give you this.
 | password  |           | string   |
 | db        | test      | string   |
 | reconnect | false     | boolean  |
+| reusable  | false     | boolean  |
 ```
