@@ -4,27 +4,18 @@ local luvit_reql = require('luvit-reql')
 local logger = luvit_reql.logger
 ```
 
-### Hard errors
-```Lua
-logger.hErr(data)
-```
+## Properties
+### hErr(data)
+Hard errors, logging data in red and ending the process
 
-### Errors
-```Lua
-logger.err(data)
-```
+### err(data)
+Soft errors, logging data in red and not ending the process
 
-### Warnings
-```Lua
-logger.warn(data)
-```
+### warn(data)
+Soft warns, logging data in orange and not ending the process
 
-### Information
-```Lua
-logger.info(data)
-```
+### info(data)
+Spits out data in white
 
-### Debug
-```Lua
-logger.debug(data)
-```
+### debug(data)
+Spits out data in blue
