@@ -4,36 +4,27 @@ local luvit_reql = require('luvit-reql')
 local emitter = luvit_reql.emitter
 ```
 
-### To send an event to all listeners on an event:  
-```Lua
-emitter:fire(eventName, ...)
-```
->Returns nothing
+## Methods
+## `void` fire(eventName, ...)
+To send an event to all listeners on an event
+- eventName: string
+- ...: *
 
-### To add a listener to an event:  
-```Lua
-emitter:on(eventName, function(...)
-    print(...)
-end)
-```
->Returns an id
+## `string` on(eventName, listener)
+To add a listener to an event, returns the emitter id
+- eventName: string
+- listner: function
 
-### To listen to an event once:  
-```Lua
-emitter:once(eventName, function(...)
-    print(...)
-end)
-```
->Returns an id
+### `string` once(eventName, listener)
+To listen to an event once, returns the emitter id
+- eventName: string
+- listener: function
 
-### To wait for an event:  
-```Lua
-emitter:waitFor(eventName, [timeout])
-```
->Returns nothing
+### `void` waitFor(eventName[, timeout])
+To wait for an event
+- eventName: string
+- timeout: number
 
-### To delete an emitter callback:  
-```Lua
-emitter:del(id)
-```
->Returns nothing
+### `void` del(id)
+To delete an emitter callback
+- id: string
