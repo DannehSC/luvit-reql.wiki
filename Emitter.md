@@ -5,12 +5,12 @@ local emitter = luvit_reql.emitter
 ```
 
 ## Methods
-## `void` fire(eventName, ...)
+### `void` fire(eventName, ...)
 To send an event to all listeners on an event
 - eventName: string
 - ...: *
 
-## `string` on(eventName, listener)
+### `string` on(eventName, listener)
 To add a listener to an event, returns the emitter id
 - eventName: string
 - listner: function
