@@ -1,19 +1,21 @@
-### Query one:
-Fetch the data with the id `wow` from table `extreme` inside database `super`.
-```Lua
-connection().reql().db('super').table('extreme').get('wow').run()
+### Fetching Data
+Fetch data from and id in a table in a database
+```lua
+connection().reql().db('database').table('table').get('id').run()
 ```
 
-### Query two: 
-Insert the data with the id `wow` to the table `extreme` inside database `super`.
-```Lua
-connection().reql().db('super').table('extreme').insert({
-    id = 'wow',
-    data = {
-	'this',
-	'is',
-	'cool'
-    },
-    this = 'cool query' 
+### Inserting Data
+Insert data into a table in a database  
+This data is required to be JSON compatiable; No Functions, Userdata or Coroutines
+```lua
+connection().reql().db('database').table('table').insert({
+    id = 'id',
+    data = {
+        'arrays',
+        'are',
+        'cool'
+    },
+    these = 'keys work',
+    too = true
 }).run()
 ```
