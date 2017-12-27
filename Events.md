@@ -1,8 +1,8 @@
-# Emitter:  
-See [emitter](https://github.com/DannehSC/luvit-reql/wiki/Emitter) for info on events.
+See [[Emitter]] for information how events are emitted.
 
-### connection:  
+## Events
+### connection
 Fired whenever the connection reconnects or connects initially.
 
-### quit:  
+### quit
 Fired whenever the socket is permanently closed.
