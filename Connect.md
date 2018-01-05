@@ -3,7 +3,7 @@ To open a connection with luvit-reql you can do the following example.
 **Caution. This MUST be ran inside a coroutine.**
 ```Lua
 local luvitReQL = require('luvit-reql')
-luvitReQL.connect(options)
+local connection = luvitReQL.connect(options)
 ```
 
 ### Options
