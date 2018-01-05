@@ -1,7 +1,7 @@
 See [[Emitter]] for information how events are emitted.
 
 ## Events
-### connection
+### connected
 Fired whenever the connection reconnects or connects initially.
 
 ### quit
