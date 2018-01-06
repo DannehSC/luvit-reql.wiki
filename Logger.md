@@ -15,7 +15,7 @@ Soft errors, logging data in red and not ending the process
 Soft warns, logging data in orange and not ending the process
 
 ### info(data)
-Spits out data in white
+Spits out data in blue
 
 ### debug(data)
-Spits out data in blue
+Spits out data in blue with yellow text
