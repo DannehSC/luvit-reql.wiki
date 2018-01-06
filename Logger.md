@@ -5,7 +5,7 @@ local logger = luvit_reql.logger
 ```
 
 ## Properties
-### hErr(data)
+### harderr(data)
 Hard errors, logging data in red and ending the process
 
 ### err(data)
