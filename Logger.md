@@ -18,4 +18,4 @@ Soft warns, logging data in orange and not ending the process
 Spits out data in blue
 
 ### debug(data)
-Spits out data in blue with yellow text
+Spits out data in yellow
