@@ -7,7 +7,7 @@ local connection = luvitReQL.connect(options)
 ```
 
 ### Options
-| Setting   | Default   | Type    |
+| Setting   | Default   | Type     |
 | --------- | --------- | -------- |
 | address   | 127.0.0.1 | string   |
 | port      | 28015     | number   |
