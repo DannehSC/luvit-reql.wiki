@@ -16,3 +16,16 @@ local connection = luvitReQL.connect(options)
 | db        | test      | string   |
 | reconnect | false     | boolean  |
 | reusable  | false     | boolean  |
+
+#### Raw:
+```lua
+local options = {
+    address = '127.0.0.1',
+    port = 28015,
+    user = 'admin',
+    password = '',
+    db = 'test',
+    reconnect = false,
+    reusable = false
+}
+```
