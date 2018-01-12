@@ -34,10 +34,10 @@ local options = {
 
 ## Options Explained
 ### address
-Specifies what address to connect to in `http(s)://address:port`
+Specifies what address to connect to in `ws(s)://address:port`
 
 ### port
-Specifies what port to connect to in `http(s)://address:port`
+Specifies what port to connect to in `ws(s)://address:port`
 
 ### user
 Specifies what user to authorize as
