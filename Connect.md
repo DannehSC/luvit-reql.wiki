@@ -16,6 +16,7 @@ local connection = luvitReQL.connect(options)
 | db        | test      | string   |
 | reconnect | false     | boolean  |
 | reusable  | false     | boolean  |
+| debug     | false     | boolean  |
 
 #### Raw:
 ```lua
@@ -26,6 +27,32 @@ local options = {
     password = '',
     db = 'test',
     reconnect = false,
-    reusable = false
+    reusable = false,
+    debug = false
 }
 ```
+
+## Options Explained
+### address
+Specifies what address to connect to in `http(s)://address:port`
+
+### port
+Specifies what port to connect to in `http(s)://address:port`
+
+### user
+Specifies what user to authorize as
+
+### password
+Specifies the password for the user above
+
+### db [Optional]
+Specifies what db to use as default, equal to always using `reql.db(name)`
+
+### reconnect
+Specifies whether or not to reconnect to RethinkDB automatically
+
+### reusable
+Specifies whether or not you can use reql queries more than once
+
+### debug
+Specifies whether or not debug mode should be enabled or not
