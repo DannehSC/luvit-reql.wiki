@@ -1,10 +1,14 @@
 # Connection
 To open a connection with luvit-reql you can do the following example.   
-**Caution. This MUST be ran inside a coroutine.**
-```Lua
+**Caution. If ran outside a coroutine, a callback function MUST be supplied on reql.connect**
+```lua
 local luvitReQL = require('luvit-reql')
-local connection = luvitReQL.connect(options)
+local connection = luvitReQL.connect(options, callback)
 ```
+
+### Callback
+The callback must be a function and will be called with the connection after the driver has successfully connected to RethinkDB
+* Only called for Async Mode (reql.connect not called in a coroutine); ignored for Sync Mode (reql.connect called in a coroutine)
 
 ### Options
 | Setting   | Default   | Type     |
