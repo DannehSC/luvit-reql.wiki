@@ -1,3 +1,17 @@
-Welcome to the Luvit-ReQL wiki!
+## Welcome to the Luvit-ReQL wiki!
 
-**NOTE: THIS WIKI DOES NOT COVER THE ENTIRETY OF RETHINKDB. PLEASE REFER TO THIS [LINK](https://www.rethinkdb.com/docs/) FOR MORE.**
+**Please refer to the [RethinkDB Documentation](https://www.rethinkdb.com/docs/) for everything not covered here.**
+
+## Tutorials
+- [[Basic Queries]]
+
+## Utilities
+- [[Emitter]]
+- [[Logger]]
+
+## Documentation
+- [[Custom Methods]]
+- [[Connect]]
+- [[Events]]
+- [[ReQL]]
+- [[Connection]]
