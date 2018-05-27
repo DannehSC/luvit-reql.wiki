@@ -25,14 +25,14 @@ The callback must be a function and will be called with the connection after the
 #### Raw:
 ```lua
 local options = {
-    address = '127.0.0.1',
-    port = 28015,
-    user = 'admin',
-    password = '',
-    db = 'test',
+    address   = '127.0.0.1',
+    port      = 28015,
+    user      = 'admin',
+    password  = '',
+    db        = 'test',
     reconnect = false,
-    reusable = false,
-    debug = false
+    reusable  = false,
+    debug     = false
 }
 ```
 
