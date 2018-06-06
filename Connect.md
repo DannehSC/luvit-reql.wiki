@@ -11,16 +11,17 @@ The callback must be a function and will be called with the connection after the
 * Only called for Async Mode (reql.connect not called in a coroutine); ignored for Sync Mode (reql.connect called in a coroutine)
 
 ### Options
-| Setting   | Default   | Type     |
-| --------- | --------- | -------- |
-| address   | 127.0.0.1 | string   |
-| port      | 28015     | number   |
-| user      | admin     | string   |
-| password  |           | string   |
-| db        | test      | string   |
-| reconnect | false     | boolean  |
-| reusable  | false     | boolean  |
-| debug     | false     | boolean  |
+| Setting   | Default       | Type    |
+| --------- | ------------- | ------- |
+| address   | 127.0.0.1     | string  |
+| port      | 28015         | number  |
+| user      | admin         | string  |
+| password  |               | string  |
+| db        | test          | string  |
+| reconnect | false         | boolean |
+| reusable  | false         | boolean |
+| debug     | false         | boolean |
+| file      | luvitreql.log | string  |
 
 #### Raw:
 ```lua
@@ -32,7 +33,8 @@ local options = {
     db        = 'test',
     reconnect = false,
     reusable  = false,
-    debug     = false
+    debug     = false,
+    file      = 'luvitreql.log'
 }
 ```
 
