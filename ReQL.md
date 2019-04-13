@@ -55,16 +55,6 @@ Consult [RethinkDB Documentation](https://www.rethinkdb.com/api/javascript/updat
 
 Consult [RethinkDB Documentation](https://www.rethinkdb.com/api/javascript/filter/)
 
-### inOrUp(tbl)
-- tbl: table
-
-Consult [[Custom Methods]]
-
-### inOrRe(tbl)
-- tbl: table
-
-Consult [[Custom Methods]]
-
 ### changes(tbl)
 Consult [RethinkDB Documentation](https://www.rethinkdb.com/api/javascript/changes/)
 
