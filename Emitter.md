@@ -10,21 +10,26 @@ To send an event to all listeners on an event
 - eventName: string
 - ...: *
 
-### `string` on(eventName, listener)
-To add a listener to an event, returns the emitter id
+### `function` on(eventName, listener)
+To add a listener to an event, returns the function listener
 - eventName: string
 - listner: function
 
-### `string` once(eventName, listener)
-To listen to an event once, returns the emitter id
+### `function` once(eventName, listener)
+To listen to an event once, returns the function listener
 - eventName: string
 - listener: function
 
-### `void` waitFor(eventName[, timeout])
+### `void` remove(eventName, listener)
+Remove a specific listeners from an event
+- eventName: string
+- listener: function
+
+### `void` removeAll(eventName)
+Remove all listeners to an event
+- eventName: string
+
+### `void` waitFor(eventName[, timeout, predicate]])
 To wait for an event
 - eventName: string
 - timeout: number
-
-### `void` del(id)
-To delete an emitter callback
-- id: string
