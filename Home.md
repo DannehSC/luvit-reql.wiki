@@ -10,7 +10,6 @@
 - [[Logger]]
 
 ## Documentation
-- [[Custom Methods]]
 - [[Connect]]
 - [[Events]]
 - [[ReQL]]
